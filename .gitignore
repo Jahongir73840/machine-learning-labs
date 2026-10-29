@@ -1,0 +1,13 @@
+# data is downloaded by the scripts
+data/
+
+# environment
+.venv/
+__pycache__/
+*.pyc
+pip.log
+
+# tooling
+mlruns/
+.ipynb_checkpoints/
+.pytest_cache/
