@@ -1,0 +1,26 @@
+{
+  "raw_file": "data/raw/adult_openml_v2.csv",
+  "raw_sha256": "d273d956c28eba72241f69dcbb78e37e93862248503a1873fb44b9fc2a6ae00b",
+  "rows": 48842,
+  "columns": 15,
+  "column_names": [
+    "age",
+    "workclass",
+    "fnlwgt",
+    "education",
+    "education-num",
+    "marital-status",
+    "occupation",
+    "relationship",
+    "race",
+    "sex",
+    "capital-gain",
+    "capital-loss",
+    "hours-per-week",
+    "native-country",
+    "class"
+  ],
+  "expected_rows": 48842,
+  "expected_columns": 15,
+  "shape_ok": true
+}

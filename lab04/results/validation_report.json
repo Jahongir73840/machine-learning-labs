@@ -1,0 +1,202 @@
+{
+  "n_rows": 48842,
+  "types": {
+    "age": {
+      "expected": "int",
+      "non_numeric": 0,
+      "non_integer": 0,
+      "ok": true
+    },
+    "fnlwgt": {
+      "expected": "int",
+      "non_numeric": 0,
+      "non_integer": 0,
+      "ok": true
+    },
+    "education-num": {
+      "expected": "int",
+      "non_numeric": 0,
+      "non_integer": 0,
+      "ok": true
+    },
+    "capital-gain": {
+      "expected": "int",
+      "non_numeric": 0,
+      "non_integer": 0,
+      "ok": true
+    },
+    "capital-loss": {
+      "expected": "int",
+      "non_numeric": 0,
+      "non_integer": 0,
+      "ok": true
+    },
+    "hours-per-week": {
+      "expected": "int",
+      "non_numeric": 0,
+      "non_integer": 0,
+      "ok": true
+    },
+    "workclass": {
+      "expected": "category",
+      "n_levels": 9,
+      "ok": true
+    },
+    "education": {
+      "expected": "category",
+      "n_levels": 16,
+      "ok": true
+    },
+    "marital-status": {
+      "expected": "category",
+      "n_levels": 7,
+      "ok": true
+    },
+    "occupation": {
+      "expected": "category",
+      "n_levels": 15,
+      "ok": true
+    },
+    "relationship": {
+      "expected": "category",
+      "n_levels": 6,
+      "ok": true
+    },
+    "race": {
+      "expected": "category",
+      "n_levels": 5,
+      "ok": true
+    },
+    "sex": {
+      "expected": "category",
+      "n_levels": 2,
+      "ok": true
+    },
+    "native-country": {
+      "expected": "category",
+      "n_levels": 42,
+      "ok": true
+    },
+    "income": {
+      "expected": "category",
+      "n_levels": 2,
+      "ok": true
+    }
+  },
+  "ranges": {
+    "age": {
+      "min_allowed": 17,
+      "max_allowed": 90,
+      "observed_min": 17.0,
+      "observed_max": 90.0,
+      "violations": 0,
+      "example_rows": []
+    },
+    "hours-per-week": {
+      "min_allowed": 1,
+      "max_allowed": 99,
+      "observed_min": 1.0,
+      "observed_max": 99.0,
+      "violations": 0,
+      "example_rows": []
+    },
+    "capital-gain": {
+      "min_allowed": 0,
+      "max_allowed": 99999,
+      "observed_min": 0.0,
+      "observed_max": 99999.0,
+      "violations": 0,
+      "example_rows": []
+    },
+    "capital-loss": {
+      "min_allowed": 0,
+      "max_allowed": 4356,
+      "observed_min": 0.0,
+      "observed_max": 4356.0,
+      "violations": 0,
+      "example_rows": []
+    }
+  },
+  "missing": {
+    "age": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "workclass": {
+      "count": 2799,
+      "percent": 5.731
+    },
+    "fnlwgt": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "education": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "education-num": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "marital-status": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "occupation": {
+      "count": 2809,
+      "percent": 5.751
+    },
+    "relationship": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "race": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "sex": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "capital-gain": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "capital-loss": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "hours-per-week": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "native-country": {
+      "count": 857,
+      "percent": 1.755
+    },
+    "income": {
+      "count": 0,
+      "percent": 0.0
+    }
+  },
+  "unknown_categories": {
+    "workclass": [],
+    "education": [],
+    "marital-status": [],
+    "occupation": [],
+    "relationship": [],
+    "race": [],
+    "sex": [],
+    "native-country": [],
+    "income": []
+  },
+  "duplicates": {
+    "exact_duplicate_rows": 52,
+    "policy": "reported only; dropped later from the train split only"
+  },
+  "label_distribution": {
+    "<=50K": 37155,
+    ">50K": 11687
+  },
+  "all_checks_passed": true
+}

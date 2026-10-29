@@ -1,0 +1,70 @@
+seed: 42
+dataset:
+  source: OpenML
+  name: adult
+  version: 2
+  openml_id: 1590
+split:
+  test_size: 0.3
+  stratify: income
+  random_state: 42
+  before_cleaning: true
+missing_token: '?'
+imputation:
+  numeric: median
+  categorical: most_frequent (mode)
+  fit_on: train
+outliers:
+  method: clip
+  lower_percentile: 1
+  upper_percentile: 99
+  fit_on: train
+duplicates:
+  drop_exact_duplicates_from: train only
+  test: untouched
+encoding:
+  numeric: StandardScaler
+  categorical: OneHotEncoder(handle_unknown=ignore)
+derived_features:
+  capital_net: capital-gain - capital-loss
+  hours_per_age: hours-per-week / (age - 16)
+model:
+  name: LogisticRegression
+  max_iter: 1000
+  random_state: 42
+positive_label: '>50K'
+outputs:
+  raw_sha256: d273d956c28eba72241f69dcbb78e37e93862248503a1873fb44b9fc2a6ae00b
+  raw_shape:
+  - 48842
+  - 15
+  validation_all_checks_passed: true
+  split:
+    train_rows_before_dedup: 34189
+    train_duplicates_dropped: 24
+    train_rows: 34165
+    test_rows: 14653
+    train_positive_rate: 0.2394
+    test_positive_rate: 0.2393
+  processed:
+    file: data/processed/adult_processed.csv
+    rows: 48818
+    columns: 109
+    sha256: 029cac657ba8a7b44f3c6c58047c2e445e0bfd663a622cff9c81bbdc159f95ad
+  feature_ablation:
+  - derived_features: false
+    n_model_inputs: 105
+    accuracy: 0.854
+    f1: 0.6601
+  - derived_features: true
+    n_model_inputs: 107
+    accuracy: 0.8578
+    f1: 0.6696
+  label_quality:
+    duplicate_feature_groups: 54
+    conflicting_label_groups: 5
+    rows_in_conflicting_groups: 10
+    sample_rows_checked: 50
+    sample_rows_flagged: 0
+    sample_rows_with_missing: 3
+  preprocessor: lab04/results/preprocessor.joblib
