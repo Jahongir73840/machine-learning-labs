@@ -1,0 +1,4 @@
+layer,hand_flops,thop_flops,gap_percent
+"MLP Linear(784,256)",401408,401408.0,0.0
+"CNN Conv2d(16,32,3) on 14x14",1806336,1806336.0,0.0
+Attention encoder layer,1114112,0.0,-100.0

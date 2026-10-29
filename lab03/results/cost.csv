@@ -1,0 +1,4 @@
+model,params_torchinfo,params_pytorch,flops_thop_whole_model,latency_b1_ms,latency_b128_ms
+MLP,235146,235146,469504.0,0.1942,2.8333
+CNN,20490,20490,2063488.0,0.7692,7.1019
+Attention,71818,71818,101632.0,2.7167,7.4462

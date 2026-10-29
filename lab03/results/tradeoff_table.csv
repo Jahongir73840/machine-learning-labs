@@ -1,0 +1,4 @@
+model,params_torchinfo,params_pytorch,flops_thop_whole_model,latency_b1_ms,latency_b128_ms,test_accuracy,final_val_accuracy,train_time_s
+MLP,235146,235146,469504.0,0.1942,2.8333,0.8795,0.8814,94.5
+CNN,20490,20490,2063488.0,0.7692,7.1019,0.8958,0.896,254.1
+Attention,71818,71818,101632.0,2.7167,7.4462,0.8617,0.861,302.2

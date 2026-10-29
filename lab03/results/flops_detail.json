@@ -1,0 +1,26 @@
+{
+  "torch_threads": 14,
+  "hand_flops_detail": {
+    "MLP Linear(784,256)": {
+      "hand": 401408,
+      "thop": 401408.0
+    },
+    "CNN Conv2d(16,32,3) on 14x14": {
+      "hand": 1806336,
+      "thop": 1806336.0
+    },
+    "Attention encoder layer": {
+      "hand": 1114112,
+      "breakdown": {
+        "qkv_proj": 393216,
+        "scores_QK^T": 32768,
+        "attn_x_V": 32768,
+        "out_proj": 131072,
+        "ffn": 524288
+      },
+      "thop": 0.0,
+      "hooks_linear_modules_only": 524288,
+      "hooks_plus_in_proj": 917504
+    }
+  }
+}
