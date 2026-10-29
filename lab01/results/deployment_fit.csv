@@ -1,0 +1,9 @@
+model,target,memory_budget,latency_budget_ms,size_budget_kb,fits_python_process,reason_python_process,fits_model_only,reason_model_only
+logreg,Cloud,>= 1 GB,100,512000,yes,all budgets met,yes,all budgets met
+logreg,Edge,256-1024 MB,50,51200,yes,all budgets met,yes,all budgets met
+logreg,Mobile,64-256 MB,20,10240,yes,all budgets met,yes,all budgets met
+logreg,TinyML,<= 256 KB,10,100,no,memory 109.2 MB > <= 256 KB,yes,all budgets met
+random_forest,Cloud,>= 1 GB,100,512000,yes,all budgets met,yes,all budgets met
+random_forest,Edge,256-1024 MB,50,51200,yes,all budgets met,yes,all budgets met
+random_forest,Mobile,64-256 MB,20,10240,yes,all budgets met,yes,all budgets met
+random_forest,TinyML,<= 256 KB,10,100,no,memory 109.7 MB > <= 256 KB; size 284.1 KB > 100 KB,no,memory 0.3 MB > <= 256 KB; size 284.1 KB > 100 KB
