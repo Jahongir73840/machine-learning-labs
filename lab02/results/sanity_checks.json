@@ -1,0 +1,378 @@
+{
+  "W16": {
+    "output_shape": [
+      1257,
+      10
+    ],
+    "shape_ok": true,
+    "max_abs_row_sum_error": 4.440892098500626e-16,
+    "rows_sum_to_1": true,
+    "initial_loss": 2.302585521558152,
+    "ln10": 2.302585092994046
+  },
+  "W64": {
+    "output_shape": [
+      1257,
+      10
+    ],
+    "shape_ok": true,
+    "max_abs_row_sum_error": 3.3306690738754696e-16,
+    "rows_sum_to_1": true,
+    "initial_loss": 2.302592494010702,
+    "ln10": 2.302585092994046
+  },
+  "grad_check_at_init": {
+    "state": "at initialisation, stable loss difference",
+    "n_pass": 10,
+    "required": 9,
+    "passed": true,
+    "checks": [
+      {
+        "param": "W1",
+        "index": [
+          5,
+          49
+        ],
+        "analytic": 6.614594254696478e-05,
+        "numeric": 6.614594254688617e-05,
+        "relative_error": 1.1883519151516874e-12,
+        "pass": true
+      },
+      {
+        "param": "W2",
+        "index": [
+          41,
+          28
+        ],
+        "analytic": -3.318281564980164e-05,
+        "numeric": -3.31828156496796e-05,
+        "relative_error": 3.677822531046401e-12,
+        "pass": true
+      },
+      {
+        "param": "W3",
+        "index": [
+          27,
+          8
+        ],
+        "analytic": 1.2560544221164748e-06,
+        "numeric": 1.2560544221133273e-06,
+        "relative_error": 2.505922017847968e-12,
+        "pass": true
+      },
+      {
+        "param": "W1",
+        "index": [
+          12,
+          6
+        ],
+        "analytic": -4.404594849393478e-06,
+        "numeric": -4.404594849344395e-06,
+        "relative_error": 1.1143594331111698e-11,
+        "pass": true
+      },
+      {
+        "param": "W2",
+        "index": [
+          33,
+          62
+        ],
+        "analytic": 4.0318740340703885e-05,
+        "numeric": 4.0318740340712044e-05,
+        "relative_error": 2.0235308144573192e-13,
+        "pass": true
+      },
+      {
+        "param": "W3",
+        "index": [
+          47,
+          7
+        ],
+        "analytic": 4.107188041745391e-06,
+        "numeric": 4.107188041749993e-06,
+        "relative_error": 1.1204575869557267e-12,
+        "pass": true
+      },
+      {
+        "param": "W1",
+        "index": [
+          45,
+          50
+        ],
+        "analytic": 2.8625071029560906e-05,
+        "numeric": 2.8625071029335125e-05,
+        "relative_error": 7.887551232804073e-12,
+        "pass": true
+      },
+      {
+        "param": "W2",
+        "index": [
+          32,
+          8
+        ],
+        "analytic": -1.5235371144968548e-07,
+        "numeric": -1.5235371144934981e-07,
+        "relative_error": 2.2031841031977117e-12,
+        "pass": true
+      },
+      {
+        "param": "W3",
+        "index": [
+          53,
+          4
+        ],
+        "analytic": 8.941145687395809e-05,
+        "numeric": 8.941145687395405e-05,
+        "relative_error": 4.516930194082095e-14,
+        "pass": true
+      },
+      {
+        "param": "W2",
+        "index": [
+          23,
+          11
+        ],
+        "analytic": 5.022682856688004e-06,
+        "numeric": 5.022682856671278e-06,
+        "relative_error": 3.3301643935488614e-12,
+        "pass": true
+      }
+    ]
+  },
+  "grad_check_at_init_naive": {
+    "state": "at initialisation, naive L(+) - L(-)",
+    "n_pass": 5,
+    "required": 9,
+    "passed": false,
+    "checks": [
+      {
+        "param": "W1",
+        "index": [
+          5,
+          49
+        ],
+        "analytic": 6.614594254696478e-05,
+        "numeric": 6.614593317522122e-05,
+        "relative_error": 1.4168281833251053e-07,
+        "pass": true
+      },
+      {
+        "param": "W2",
+        "index": [
+          41,
+          28
+        ],
+        "analytic": -3.318281564980164e-05,
+        "numeric": -3.318281205366702e-05,
+        "relative_error": 1.0837340201952774e-07,
+        "pass": true
+      },
+      {
+        "param": "W3",
+        "index": [
+          27,
+          8
+        ],
+        "analytic": 1.2560544221164748e-06,
+        "numeric": 1.2560397166794246e-06,
+        "relative_error": 1.1707643228913971e-05,
+        "pass": false
+      },
+      {
+        "param": "W1",
+        "index": [
+          12,
+          6
+        ],
+        "analytic": -4.404594849393478e-06,
+        "numeric": -4.4045878055953835e-06,
+        "relative_error": 1.599193191432337e-06,
+        "pass": false
+      },
+      {
+        "param": "W2",
+        "index": [
+          33,
+          62
+        ],
+        "analytic": 4.0318740340703885e-05,
+        "numeric": 4.031872613552423e-05,
+        "relative_error": 3.5232201044487733e-07,
+        "pass": true
+      },
+      {
+        "param": "W3",
+        "index": [
+          47,
+          7
+        ],
+        "analytic": 4.107188041745391e-06,
+        "numeric": 4.107181261758797e-06,
+        "relative_error": 1.65076118394187e-06,
+        "pass": false
+      },
+      {
+        "param": "W1",
+        "index": [
+          45,
+          50
+        ],
+        "analytic": 2.8625071029560906e-05,
+        "numeric": 2.8625057879594348e-05,
+        "relative_error": 4.5938633812268234e-07,
+        "pass": true
+      },
+      {
+        "param": "W2",
+        "index": [
+          32,
+          8
+        ],
+        "analytic": -1.5235371144968548e-07,
+        "numeric": -1.5236700789955648e-07,
+        "relative_error": 8.72659380419961e-05,
+        "pass": false
+      },
+      {
+        "param": "W3",
+        "index": [
+          53,
+          4
+        ],
+        "analytic": 8.941145687395809e-05,
+        "numeric": 8.94114338123586e-05,
+        "relative_error": 2.5792667179111784e-07,
+        "pass": true
+      },
+      {
+        "param": "W2",
+        "index": [
+          23,
+          11
+        ],
+        "analytic": 5.022682856688004e-06,
+        "numeric": 5.022693372325193e-06,
+        "relative_error": 2.0936251547980344e-06,
+        "pass": false
+      }
+    ]
+  },
+  "grad_check_after_200_steps": {
+    "state": "after 200 SGD steps, stable loss difference",
+    "n_pass": 10,
+    "required": 9,
+    "passed": true,
+    "checks": [
+      {
+        "param": "W1",
+        "index": [
+          5,
+          49
+        ],
+        "analytic": 5.5620453172085286e-05,
+        "numeric": 5.562045317338362e-05,
+        "relative_error": 2.3342709875163153e-11,
+        "pass": true
+      },
+      {
+        "param": "W2",
+        "index": [
+          41,
+          28
+        ],
+        "analytic": 9.705580530669226e-05,
+        "numeric": 9.705580530246662e-05,
+        "relative_error": 4.353822315242194e-11,
+        "pass": true
+      },
+      {
+        "param": "W3",
+        "index": [
+          27,
+          8
+        ],
+        "analytic": 3.862107941763552e-05,
+        "numeric": 3.862107941855884e-05,
+        "relative_error": 2.3907154758914443e-11,
+        "pass": true
+      },
+      {
+        "param": "W1",
+        "index": [
+          12,
+          6
+        ],
+        "analytic": -2.274561315246143e-05,
+        "numeric": -2.2745613149305173e-05,
+        "relative_error": 1.3876338231096112e-10,
+        "pass": true
+      },
+      {
+        "param": "W2",
+        "index": [
+          33,
+          62
+        ],
+        "analytic": 1.2985412259885498e-06,
+        "numeric": 1.2985412257989288e-06,
+        "relative_error": 1.4602619227027605e-10,
+        "pass": true
+      },
+      {
+        "param": "W3",
+        "index": [
+          47,
+          7
+        ],
+        "analytic": 1.8857433909697106e-05,
+        "numeric": 1.8857433906105764e-05,
+        "relative_error": 1.9044700283850928e-10,
+        "pass": true
+      },
+      {
+        "param": "W1",
+        "index": [
+          45,
+          50
+        ],
+        "analytic": -6.453250353087383e-06,
+        "numeric": -6.453250349861869e-06,
+        "relative_error": 4.998278374703725e-10,
+        "pass": true
+      },
+      {
+        "param": "W2",
+        "index": [
+          53,
+          28
+        ],
+        "analytic": -1.2888491539430872e-05,
+        "numeric": -1.288849154076373e-05,
+        "relative_error": 1.0341465130591927e-10,
+        "pass": true
+      },
+      {
+        "param": "W3",
+        "index": [
+          32,
+          3
+        ],
+        "analytic": -0.000506227880903892,
+        "numeric": -0.0005062278809041173,
+        "relative_error": 4.4505097396079717e-13,
+        "pass": true
+      },
+      {
+        "param": "W1",
+        "index": [
+          59,
+          50
+        ],
+        "analytic": 1.097942889641266e-06,
+        "numeric": 1.0979428882638163e-06,
+        "relative_error": 1.2545731207897445e-09,
+        "pass": true
+      }
+    ]
+  }
+}

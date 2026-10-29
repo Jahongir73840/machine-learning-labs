@@ -1,0 +1,5 @@
+width,batch,forward_median_us,backward_median_us,backward_over_forward,forward_matmul_flops,backward_matmul_flops,flops_ratio_bwd_fwd
+16,32,83.05,89.0,1.07,92160,118784,1.29
+16,1257,1073.05,1258.1,1.17,3620160,4665984,1.29
+64,32,68.75,91.3,1.33,565248,868352,1.54
+64,1257,2844.1,4481.3,1.58,22203648,34109952,1.54
