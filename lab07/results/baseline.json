@@ -1,0 +1,74 @@
+{
+ "model": "BigCNN(32, 64, 300)",
+ "epochs": 10,
+ "params": 962926,
+ "per_layer_params": {
+  "conv1.weight": 288,
+  "conv1.bias": 32,
+  "conv2.weight": 18432,
+  "conv2.bias": 64,
+  "fc1.weight": 940800,
+  "fc1.bias": 300,
+  "fc2.weight": 3000,
+  "fc2.bias": 10
+ },
+ "val_acc": 0.921,
+ "test_acc": 0.9214,
+ "size_bytes_state_dict": 3854464,
+ "flops_per_sample": 9564528,
+ "latency_ms_b1": 0.8604000322520733,
+ "latency_ms_b64": 7.440199959091842,
+ "train_seconds": 250.48317809961736,
+ "train_log": [
+  {
+   "epoch": 1,
+   "train_loss": 0.4408141850688241,
+   "seconds": 26.328737500007264
+  },
+  {
+   "epoch": 2,
+   "train_loss": 0.2832119718681682,
+   "seconds": 29.264715599943884
+  },
+  {
+   "epoch": 3,
+   "train_loss": 0.23190488594445316,
+   "seconds": 30.96588339994196
+  },
+  {
+   "epoch": 4,
+   "train_loss": 0.201314591663534,
+   "seconds": 30.266783499973826
+  },
+  {
+   "epoch": 5,
+   "train_loss": 0.17481788543571125,
+   "seconds": 30.85420709999744
+  },
+  {
+   "epoch": 6,
+   "train_loss": 0.15030075711011887,
+   "seconds": 24.219284899998456
+  },
+  {
+   "epoch": 7,
+   "train_loss": 0.13243300764235583,
+   "seconds": 20.956537499907427
+  },
+  {
+   "epoch": 8,
+   "train_loss": 0.11259668784466657,
+   "seconds": 19.063292199978605
+  },
+  {
+   "epoch": 9,
+   "train_loss": 0.09551296300996434,
+   "seconds": 19.400979599915445
+  },
+  {
+   "epoch": 10,
+   "train_loss": 0.07908864323984494,
+   "seconds": 19.16275679995306
+  }
+ ]
+}

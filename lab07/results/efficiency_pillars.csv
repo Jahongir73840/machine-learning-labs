@@ -1,0 +1,6 @@
+variant,train_images_seen,supervision,params,nonzero_params,size_dense_kb,size_best_format_kb,test_acc,flops_executed_dense,flops_nonzero,latency_b1_ms,latency_b64_ms,energy_mJ_per_image,cpu_energy_mJ_per_image,energy_run_s,energy_method
+Baseline CNN (dense),550000,labels,962926,962926,3764.1,3764.1,0.9214,9564528,9564528,1.0244,7.844,11.8559,5.5108,16.59,"codecarbon 13th Gen Intel(R) Core(TM) i7-13650HX, cpu_power=42.5 W, ram_power=8.9 W"
+Unstructured global 90% + FT,715000,labels,962926,96658,3764.1,759.5,0.922,9564528,2888058,1.0227,7.965,10.9855,5.1156,15.4,"codecarbon 13th Gen Intel(R) Core(TM) i7-13650HX, cpu_power=42.5 W, ram_power=8.9 W"
+Structured 50% filters + FT,715000,labels,478510,478510,1871.9,1871.9,0.918,2978928,2978928,0.787,4.438,6.3864,2.9792,8.96,"codecarbon 13th Gen Intel(R) Core(TM) i7-13650HX, cpu_power=42.5 W, ram_power=8.9 W"
+"Student, labels only",550000,labels,105866,105866,416.2,416.2,0.9088,2234112,2234112,0.6843,3.956,6.1626,2.8889,8.7,"codecarbon 13th Gen Intel(R) Core(TM) i7-13650HX, cpu_power=42.5 W, ram_power=8.9 W"
+"Student, distilled (T=4, a=0.5)",550000,labels + teacher soft targets,105866,105866,416.2,416.2,0.9051,2234112,2234112,0.6886,4.294,6.3834,2.9779,8.97,"codecarbon 13th Gen Intel(R) Core(TM) i7-13650HX, cpu_power=42.5 W, ram_power=8.9 W"
