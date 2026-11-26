@@ -1,0 +1,51 @@
+# 1. Autograd graph built during the eager forward pass (output -> leaves)
+
+SumBackward0
+  AddmmBackward0
+    TBackward0
+      AccumulateGrad  (leaf (10, 128))
+    ReluBackward0
+      AddmmBackward0
+        TBackward0
+          AccumulateGrad  (leaf (128, 256))
+        ReluBackward0
+          AddmmBackward0
+            TBackward0
+              AccumulateGrad  (leaf (256, 784))
+            AccumulateGrad  (leaf (256,))
+        AccumulateGrad  (leaf (128,))
+    AccumulateGrad  (leaf (10,))
+
+# 2. torch.fx symbolic trace (static graph of the forward pass)
+
+placeholder    x          target=x
+call_method    flatten    target=flatten
+call_module    fc1        target=fc1
+call_function  relu       target=<built-in method relu of type object at 0x00007FFB4CE949D0>
+call_module    fc2        target=fc2
+call_function  relu_1     target=<built-in method relu of type object at 0x00007FFB4CE949D0>
+call_module    fc3        target=fc3
+output         output     target=output
+
+# 3. torch.jit.trace graph (TorchScript IR, inlined)
+
+graph(%self.1 : __torch__.SmallMLP,
+      %x : Float(1, 1, 28, 28, strides=[784, 784, 28, 1], requires_grad=0, device=cpu)):
+  %fc3 : __torch__.torch.nn.modules.linear.___torch_mangle_1.Linear = prim::GetAttr[name="fc3"](%self.1)
+  %fc2 : __torch__.torch.nn.modules.linear.___torch_mangle_0.Linear = prim::GetAttr[name="fc2"](%self.1)
+  %fc1 : __torch__.torch.nn.modules.linear.Linear = prim::GetAttr[name="fc1"](%self.1)
+  %5 : int = prim::Constant[value=1]()
+  %6 : int = prim::Constant[value=-1]()
+  %input.1 : Float(1, 784, strides=[784, 1], requires_grad=0, device=cpu) = aten::flatten(%x, %5, %6)
+  %bias.1 : Tensor = prim::GetAttr[name="bias"](%fc1)
+  %weight.1 : Tensor = prim::GetAttr[name="weight"](%fc1)
+  %15 : Float(1, 256, strides=[256, 1], requires_grad=1, device=cpu) = aten::linear(%input.1, %weight.1, %bias.1), scope: __module.fc1
+  %input.3 : Float(1, 256, strides=[256, 1], requires_grad=1, device=cpu) = aten::relu(%15)
+  %bias.3 : Tensor = prim::GetAttr[name="bias"](%fc2)
+  %weight.3 : Tensor = prim::GetAttr[name="weight"](%fc2)
+  %18 : Float(1, 128, strides=[128, 1], requires_grad=1, device=cpu) = aten::linear(%input.3, %weight.3, %bias.3), scope: __module.fc2
+  %input : Float(1, 128, strides=[128, 1], requires_grad=1, device=cpu) = aten::relu(%18)
+  %bias : Tensor = prim::GetAttr[name="bias"](%fc3)
+  %weight : Tensor = prim::GetAttr[name="weight"](%fc3)
+  %21 : Float(1, 10, strides=[10, 1], requires_grad=1, device=cpu) = aten::linear(%input, %weight, %bias), scope: __module.fc3
+  return (%21)

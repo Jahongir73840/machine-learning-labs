@@ -1,0 +1,65 @@
+{
+  "fx_graph_nodes": 8,
+  "compile_notes": {
+    "jit.trace build_s": 0.012,
+    "jit.script build_s": 0.006,
+    "torch.compile": "unsupported: BackendCompilerFailed: backend='inductor' raised:\nInvalidCxxCompiler: No working C++ compiler found in torch._inductor.config.cpp.cxx: (None, 'g++')\n\nSet TORCH_LOGS=\"+dynamo\" and TORCHDYNAMO_VERBOSE=1 for more information\n\n",
+    "torch.compile(aot_eager) first call s": 0.029
+  },
+  "torch_threads": 14,
+  "tensor_layout": {
+    "a": {
+      "shape": [
+        4096,
+        4096
+      ],
+      "dtype": "torch.float32",
+      "stride": [
+        4096,
+        1
+      ],
+      "is_contiguous": true,
+      "shares_storage_with_a": true
+    },
+    "a.t() (view)": {
+      "shape": [
+        4096,
+        4096
+      ],
+      "dtype": "torch.float32",
+      "stride": [
+        1,
+        4096
+      ],
+      "is_contiguous": false,
+      "shares_storage_with_a": true
+    },
+    "a.t().contiguous()": {
+      "shape": [
+        4096,
+        4096
+      ],
+      "dtype": "torch.float32",
+      "stride": [
+        4096,
+        1
+      ],
+      "is_contiguous": true,
+      "shares_storage_with_a": false
+    },
+    "a[:, ::2] (strided slice)": {
+      "shape": [
+        4096,
+        2048
+      ],
+      "dtype": "torch.float32",
+      "stride": [
+        4096,
+        2
+      ],
+      "is_contiguous": false,
+      "shares_storage_with_a": true
+    },
+    "t.view(-1)": "RuntimeError: view size is not compatible with input tensor's size and stride (at least one dimension spans across two contiguous subspaces)"
+  }
+}

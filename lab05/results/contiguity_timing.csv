@@ -1,0 +1,8 @@
+operation,view,contiguous_copy_ms,non_contiguous_view_ms,slowdown_x
+elementwise x*2+1,transpose a.t(),8.877,8.652,0.97
+row sum x.sum(dim=1),transpose a.t(),3.228,9.286,2.88
+matmul x @ x (4096x4096),transpose a.t(),388.021,389.162,1.0
+elementwise x*2+1,"strided slice a[:, ::2]",4.365,5.725,1.31
+row sum x.sum(dim=1),"strided slice a[:, ::2]",1.388,2.778,2.0
+making it contiguous: x.contiguous(),transpose a.t(),,43.708,
+making it contiguous: x.contiguous(),"strided slice a[:, ::2]",,3.424,

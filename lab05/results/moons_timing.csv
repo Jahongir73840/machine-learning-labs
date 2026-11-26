@@ -1,0 +1,4 @@
+implementation,median_s,min_s,max_s,ms_per_epoch,final_loss,train_accuracy,speedup_vs_engine
+scalar engine (Python),21.24062,21.00014,21.58506,212.4062,0.23638541,0.89,1.0
+"PyTorch float64, manual tensors",0.04312,0.04289,0.04524,0.4312,0.23638541,0.89,492.6
+"PyTorch float32, nn.Module + SGD",0.06732,0.06504,0.07084,0.6732,0.23638541,0.89,315.5
