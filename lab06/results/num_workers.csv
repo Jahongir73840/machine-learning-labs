@@ -1,0 +1,6 @@
+num_workers,loader_only_s,startup_s,loader_steady_state_s,train_epoch_s,train_epoch_persistent_workers_s,compute_only_s,train_samples_per_s,bottleneck
+0,8.92,0.03,8.88,18.2,18.2,6.63,3022.0,data loading
+1,13.62,2.92,10.7,18.53,17.99,6.63,2969.0,data loading
+2,13.18,5.63,7.55,20.55,8.43,6.63,2676.0,data loading
+4,14.87,11.27,3.6,18.37,6.79,6.63,2994.0,compute
+8,19.1,17.5,1.6,22.32,13.76,6.63,2464.0,compute

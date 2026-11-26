@@ -11,3 +11,6 @@ pip.log
 mlruns/
 .ipynb_checkpoints/
 .pytest_cache/
+
+# lab 6: per-run checkpoints (results are exported to CSV/JSON; mlruns/ is ignored above)
+lab06/results/checkpoints/

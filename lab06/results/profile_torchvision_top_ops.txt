@@ -1,0 +1,30 @@
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  
+                                                   Name    Self CPU %      Self CPU   CPU total %     CPU total  CPU time avg    # of Calls  
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  
+                                           data_loading         0.07%      17.700ms        62.01%       15.316s      35.537ms           431  
+enumerate(DataLoader)#_SingleProcessDataLoaderIter._...        40.57%       10.022s        61.93%       15.299s      35.496ms           431  
+                                               backward         1.23%     303.505ms        25.57%        6.316s      14.687ms           430  
+autograd::engine::evaluate_function: ConvolutionBack...         0.06%      15.453ms        19.32%        4.773s       5.550ms           860  
+                                   ConvolutionBackward0         0.03%       7.043ms        19.26%        4.758s       5.533ms           860  
+                             aten::convolution_backward        19.15%        4.731s        19.23%        4.751s       5.524ms           860  
+                                                forward         0.77%     190.832ms        10.11%        2.498s       5.810ms           430  
+                                               aten::to         1.56%     386.283ms         5.88%        1.452s       3.665us        396186  
+                                         aten::_to_copy         2.77%     685.439ms         5.16%        1.274s       7.267us        175320  
+                                       aten::max_pool2d         0.02%       4.073ms         4.63%        1.143s       1.329ms           860  
+                          aten::max_pool2d_with_indices         4.61%        1.138s         4.61%        1.138s       1.324ms           860  
+                                              aten::div         1.78%     440.215ms         3.62%     893.040ms      15.510us         57580  
+                                           aten::conv2d         0.02%       4.704ms         3.38%     834.151ms     969.943us           860  
+                                      aten::convolution         0.07%      16.778ms         3.36%     829.447ms     964.473us           860  
+                                     aten::_convolution         0.04%       9.913ms         3.29%     812.669ms     944.964us           860  
+                               aten::mkldnn_convolution         3.20%     790.017ms         3.25%     802.756ms     933.437us           860  
+                                               aten::eq         1.47%     363.582ms         3.18%     784.297ms      14.260us         55000  
+                                            aten::copy_         2.88%     710.899ms         2.88%     710.899ms       2.488us        285750  
+     autograd::engine::evaluate_function: ReluBackward0         0.05%      11.520ms         2.88%     710.428ms     826.079us           860  
+                                          ReluBackward0         0.04%       9.465ms         2.83%     698.581ms     812.303us           860  
+                               aten::threshold_backward         2.79%     689.443ms         2.79%     689.443ms     801.678us           860  
+                                         optimizer_step         0.08%      20.573ms         2.31%     571.413ms       1.329ms           430  
+                               Optimizer.step#Adam.step         0.93%     230.249ms         2.23%     550.840ms       1.281ms           430  
+                                              aten::any         1.28%     315.308ms         2.17%     536.734ms       9.759us         55000  
+                                           aten::select         1.73%     426.748ms         1.83%     451.693ms       4.106us        110000  
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  
+Self CPU time total: 24.702s

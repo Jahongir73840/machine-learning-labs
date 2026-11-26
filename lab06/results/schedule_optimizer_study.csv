@@ -1,0 +1,9 @@
+optimizer,initial_lr,scheduler,final_lr,best_val_acc,final_val_acc,final_train_loss,test_acc
+SGD+momentum 0.9,0.05,constant,0.05,0.9096,0.8986,0.2066,0.8959
+SGD+momentum 0.9,0.05,"StepLR(4, 0.3)",0.0045,0.9158,0.9154,0.1648,0.9145
+SGD+momentum 0.9,0.05,CosineAnnealingLR(10),0.001223587092621162,0.9166,0.9152,0.1563,0.9152
+SGD+momentum 0.9,0.05,"ReduceLROnPlateau(0.3, p=1)",0.015,0.9168,0.9136,0.1632,0.9093
+Adam,0.001,constant,0.001,0.9072,0.903,0.2078,0.8986
+Adam,0.001,"StepLR(4, 0.3)",8.999999999999999e-05,0.908,0.9074,0.2184,0.9018
+Adam,0.001,CosineAnnealingLR(10),2.4471741852423235e-05,0.908,0.9058,0.2138,0.9016
+Adam,0.001,"ReduceLROnPlateau(0.3, p=1)",0.001,0.9072,0.903,0.2078,0.8986

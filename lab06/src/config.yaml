@@ -1,0 +1,41 @@
+# Lab 6: single config object for train.py. Every study overrides a few keys with
+#   python lab06/src/train.py --config lab06/src/config.yaml --set optim.name=sgd optim.lr=0.05
+seed: 42
+experiment: lab06-fashion-cnn
+run_name: baseline
+
+data:
+  mode: memory          # memory | torchvision (Lab 3 per-sample PIL transforms)
+  batch_size: 128
+  num_workers: 0
+
+model:
+  name: cnn             # best Lab 3 model: 20,490 params, 89.6% test accuracy
+
+optim:
+  name: adam            # adam | sgd
+  lr: 0.001
+  momentum: 0.9         # used by sgd only
+  weight_decay: 0.0
+
+scheduler:
+  name: none            # none | step | cosine | plateau
+  step_size: 4          # step
+  gamma: 0.3            # step
+  t_max: null           # cosine; null = number of epochs
+  factor: 0.3           # plateau
+  patience: 1           # plateau (monitors validation loss)
+
+train:
+  epochs: 10
+  grad_accum_steps: 1   # optimizer step every k micro-batches
+  stop_after_epoch: null  # simulate an interruption (exit after this epoch's checkpoint)
+  resume: false         # continue from the last checkpoint of this run_name
+
+checkpoint:
+  dir: lab06/results/checkpoints   # <dir>/<run_name>/last.pt (+ epoch_<n>.pt)
+  keep_every_epoch: false
+
+mlflow:
+  enabled: true
+  tracking_uri: lab06/mlruns

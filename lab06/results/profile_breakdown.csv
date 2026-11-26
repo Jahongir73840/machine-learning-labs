@@ -1,0 +1,11 @@
+data_mode,phase,profiler_cpu_ms,share_percent,wall_ms_perf_counter
+torchvision,data_loading,15316.5,62.0,15324.3
+torchvision,forward,2498.1,10.1,2510.1
+torchvision,backward,6315.6,25.6,6329.5
+torchvision,optimizer_step,571.4,2.3,582.4
+torchvision,epoch total (wall),24701.5,100.0,24750.9
+memory,data_loading,2039.6,23.2,2056.5
+memory,forward,2413.3,27.5,2430.2
+memory,backward,3455.6,39.3,3476.8
+memory,optimizer_step,876.5,10.0,893.1
+memory,epoch total (wall),8785.0,100.0,8870.2

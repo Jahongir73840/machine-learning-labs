@@ -1,0 +1,6 @@
+batch_size,optimizer_steps_per_epoch,throughput_samples_s,epoch_time_s,rss_before_train_mb,peak_rss_during_train_mb,training_memory_mb,peak_working_set_process_mb,val_acc_5ep,test_acc_5ep
+32,1719,2217,24.86,689.4,694.6,5.1,698.4,0.9004,0.9017
+64,860,2817,19.55,691.2,691.2,0.0,695.1,0.9036,0.9008
+128,430,4233,12.92,691.6,693.8,2.2,695.5,0.8968,0.8914
+256,215,5618,9.81,691.3,693.7,2.4,695.4,0.8918,0.8884
+512,108,6337,8.73,691.2,693.5,2.4,695.8,0.8818,0.8779

@@ -1,0 +1,9 @@
+{
+ "max_abs_train_loss_diff_bs256_vs_accum": 8.342835252933556e-05,
+ "max_abs_val_acc_diff_bs256_vs_accum": 0.0012000000000000899,
+ "test_acc": {
+  "bs256": 0.8884,
+  "bs64_accum4": 0.889,
+  "bs64": 0.9008
+ }
+}
