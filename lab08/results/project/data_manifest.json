@@ -1,0 +1,34 @@
+{
+ "source": "UCI Adult, OpenML 1590 (lab04 raw copy data/raw/adult_openml_v2.csv)",
+ "pipeline": "lab04/src/pipeline.py (to_schema, split_and_clean, build_preprocessor with derived features)",
+ "seed": 42,
+ "validation_fraction_of_train": 0.15,
+ "raw_sha256": "d273d956c28eba72241f69dcbb78e37e93862248503a1873fb44b9fc2a6ae00b",
+ "lab4_split": {
+  "train_rows_before_dedup": 34189,
+  "train_duplicates_dropped": 24,
+  "train_rows": 34165,
+  "test_rows": 14653,
+  "train_positive_rate": 0.2394,
+  "test_positive_rate": 0.2393
+ },
+ "n_features": 106,
+ "splits": {
+  "train": {
+   "rows": 29040,
+   "positive_rate": 0.2394,
+   "sha256_X": "7d3762550f5daf899c02c7ab3e7516c46896cbe0d10af3f97b5e036e0b5af19d"
+  },
+  "val": {
+   "rows": 5125,
+   "positive_rate": 0.2394,
+   "sha256_X": "fb504a435bfe4503df25df3ec94dda9b0c51b5467fdd26983161a503c68cf91b"
+  },
+  "test": {
+   "rows": 14653,
+   "positive_rate": 0.2393,
+   "sha256_X": "b3fab364372747af96aa15750d3344c1916d254e512aedec1f918104fdf6ee07"
+  }
+ },
+ "preprocessor": "lab08/results/project/preprocessor.joblib (fitted on the 85% train part only)"
+}

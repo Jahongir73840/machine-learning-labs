@@ -1,0 +1,8 @@
+{
+ "fc1.weight": {
+  "max_abs_diff_vs_torch_quantize_per_tensor": 0.0
+ },
+ "conv2.weight": {
+  "max_abs_diff_vs_torch_quantize_per_tensor": 0.0
+ }
+}

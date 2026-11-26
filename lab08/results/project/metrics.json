@@ -1,0 +1,155 @@
+{
+ "project": "UCI Adult income >50K classifier (see lab06/proposal.md)",
+ "data": {
+  "pipeline": "lab08/src/project_pipeline.py -> lab04/src/pipeline.py",
+  "n_features": 106,
+  "rows": {
+   "train": 29040,
+   "val": 5125,
+   "test": 14653
+  },
+  "raw_sha256": "d273d956c28eba72241f69dcbb78e37e93862248503a1873fb44b9fc2a6ae00b"
+ },
+ "baselines": {
+  "logistic_regression": {
+   "at_0.5": {
+    "threshold": 0.5,
+    "f1": 0.669,
+    "accuracy": 0.8571,
+    "precision": 0.7504,
+    "recall": 0.6035,
+    "roc_auc": 0.9095
+   },
+   "tuned_threshold": {
+    "threshold": 0.31,
+    "f1": 0.696,
+    "accuracy": 0.8351,
+    "precision": 0.6225,
+    "recall": 0.7892,
+    "roc_auc": 0.9095
+   }
+  },
+  "mlp_128_64": {
+   "at_0.5": {
+    "threshold": 0.5,
+    "f1": 0.6936,
+    "accuracy": 0.8327,
+    "precision": 0.6172,
+    "recall": 0.7915,
+    "roc_auc": 0.9127
+   },
+   "tuned_threshold": {
+    "threshold": 0.58,
+    "f1": 0.6994,
+    "accuracy": 0.8494,
+    "precision": 0.6693,
+    "recall": 0.7325,
+    "roc_auc": 0.9127
+   },
+   "epochs_trained": 14,
+   "best_epoch_history": [
+    {
+     "epoch": 1,
+     "train_loss": 0.66761,
+     "val_f1_at_0.5": 0.6864
+    },
+    {
+     "epoch": 2,
+     "train_loss": 0.56665,
+     "val_f1_at_0.5": 0.6911
+    },
+    {
+     "epoch": 3,
+     "train_loss": 0.55804,
+     "val_f1_at_0.5": 0.6874
+    },
+    {
+     "epoch": 4,
+     "train_loss": 0.54993,
+     "val_f1_at_0.5": 0.6878
+    },
+    {
+     "epoch": 5,
+     "train_loss": 0.54548,
+     "val_f1_at_0.5": 0.6999
+    },
+    {
+     "epoch": 6,
+     "train_loss": 0.54062,
+     "val_f1_at_0.5": 0.6825
+    },
+    {
+     "epoch": 7,
+     "train_loss": 0.53538,
+     "val_f1_at_0.5": 0.6958
+    },
+    {
+     "epoch": 8,
+     "train_loss": 0.5327,
+     "val_f1_at_0.5": 0.691
+    },
+    {
+     "epoch": 9,
+     "train_loss": 0.52901,
+     "val_f1_at_0.5": 0.7029
+    },
+    {
+     "epoch": 10,
+     "train_loss": 0.52582,
+     "val_f1_at_0.5": 0.6978
+    },
+    {
+     "epoch": 11,
+     "train_loss": 0.52324,
+     "val_f1_at_0.5": 0.6896
+    },
+    {
+     "epoch": 12,
+     "train_loss": 0.51875,
+     "val_f1_at_0.5": 0.6879
+    },
+    {
+     "epoch": 13,
+     "train_loss": 0.51523,
+     "val_f1_at_0.5": 0.6878
+    },
+    {
+     "epoch": 14,
+     "train_loss": 0.51268,
+     "val_f1_at_0.5": 0.6811
+    }
+   ],
+   "f1_by_sex_test": {
+    "Female": {
+     "rows": 4857,
+     "positive_rate": 0.1139,
+     "f1": 0.6596
+    },
+    "Male": {
+     "rows": 9796,
+     "positive_rate": 0.3014,
+     "f1": 0.7068
+    }
+   }
+  }
+ },
+ "primary_metric": {
+  "name": "F1 (>50K), test, threshold tuned on validation",
+  "target": 0.67,
+  "logreg": 0.696,
+  "mlp": 0.6994
+ },
+ "system": {
+  "mlp_params": 22017,
+  "mlp_state_dict_bytes": 90376,
+  "preprocessor_bytes": 8860,
+  "total_deploy_bytes": 99236,
+  "latency_ms_b1_model_only_1thread": 0.0336,
+  "latency_ms_b1_end_to_end_incl_preprocessing_1thread": 7.484,
+  "budget_latency_ms": 50.0,
+  "budget_size_bytes": 5242880,
+  "meets_latency_budget": true,
+  "meets_size_budget": true
+ },
+ "torch_version": "2.3.1+cpu"
+}

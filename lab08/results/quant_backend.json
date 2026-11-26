@@ -1,0 +1,11 @@
+{
+ "engine": "fbgemm",
+ "supported_engines": [
+  "none",
+  "onednn",
+  "x86",
+  "fbgemm"
+ ],
+ "torch_threads": 14,
+ "calibration_images": 500
+}

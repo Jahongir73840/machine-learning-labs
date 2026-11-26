@@ -1,0 +1,5 @@
+calibration_data,test_acc,input_scale
+500 random training images (representative),0.9196,0.02229510061442852
+500 images of one class (Trouser),0.9204,0.02229510061442852
+"500 Gaussian-noise images N(0,1)",0.9205,0.06058357656002045
+"500 training images without normalisation ([0,1] pixels)",0.6881,0.007870171219110489

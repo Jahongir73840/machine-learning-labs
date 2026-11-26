@@ -1,0 +1,32 @@
+{
+ "onnx_version": "1.16.1",
+ "onnxruntime_version": "1.18.0",
+ "opset": 17,
+ "torch_threads": 14,
+ "baseline": {
+  "onnx_file_bytes": 3853239,
+  "max_abs_diff": 1.33514404296875e-05,
+  "mean_abs_diff": 1.1589087307584123e-06,
+  "within_1e-4": true,
+  "argmax_agreement": 1.0,
+  "test_acc_pytorch": 0.9214,
+  "test_acc_onnxruntime": 0.9214,
+  "latency_b1_ms_pytorch": 1.0640500113368034,
+  "latency_b1_ms_onnxruntime": 0.23599999258294702,
+  "latency_b64_ms_pytorch": 8.561850001569837,
+  "latency_b64_ms_onnxruntime": 2.206199977081269
+ },
+ "student_kd": {
+  "onnx_file_bytes": 424991,
+  "max_abs_diff": 1.1444091796875e-05,
+  "mean_abs_diff": 9.066096708920668e-07,
+  "within_1e-4": true,
+  "argmax_agreement": 1.0,
+  "test_acc_pytorch": 0.9051,
+  "test_acc_onnxruntime": 0.9051,
+  "latency_b1_ms_pytorch": 0.7867499371059239,
+  "latency_b1_ms_onnxruntime": 0.10095007019117475,
+  "latency_b64_ms_pytorch": 4.264649993274361,
+  "latency_b64_ms_onnxruntime": 0.7021999917924404
+ }
+}

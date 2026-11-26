@@ -1,8 +1,8 @@
 # ML Systems Labs
 
 Laboratory work for *Introduction to Machine Learning Systems* (V. J. Reddi).
-Each lab lives in its own folder with `report.md`, `src/`, `results/` and an
-(empty) `screens/` folder for screenshots.
+Each lab lives in its own folder with `report.md`, `src/`, `results/` and a
+`screens/` folder for screenshots.
 
 | Lab | Topic | Dataset | Run |
 |---|---|---|---|
@@ -10,6 +10,10 @@ Each lab lives in its own folder with `report.md`, `src/`, `results/` and an
 | [lab02](lab02/report.md) | A neural network from scratch (NumPy) | sklearn digits | `python lab02/src/run_all.py` |
 | [lab03](lab03/report.md) | Architectures and their costs (MLP / CNN / Attention) | Fashion-MNIST | `python lab03/src/run_all.py` |
 | [lab04](lab04/report.md) | Data pipeline and quality | UCI Adult (OpenML 1590) | `python lab04/src/pipeline.py` |
+| [lab05](lab05/report.md) | Frameworks and automatic differentiation | make_moons, synthetic | `python lab05/src/run_all.py` |
+| [lab06](lab06/report.md) | Training pipelines (YAML, MLflow, profiler) + [project proposal](lab06/proposal.md) | Fashion-MNIST | `python lab06/src/run_all.py` |
+| [lab07](lab07/report.md) | Compression: pruning and distillation | Fashion-MNIST | `python lab07/src/run_all.py` |
+| [lab08](lab08/report.md) | Quantization, ONNX export + project milestone | Fashion-MNIST, UCI Adult | `python lab08/src/run_all.py` (after lab07) |
 
 ## Setup
 
@@ -46,4 +50,13 @@ lab01/  report.md  src/  results/  screens/
 lab02/  report.md  src/  results/  screens/
 lab03/  report.md  src/  results/  screens/
 lab04/  report.md  data_card.md  src/  results/  screens/
+lab05/  report.md  src/  results/  screens/
+lab06/  report.md  proposal.md  src/ (config.yaml)  results/  screens/
+lab07/  report.md  src/  results/ (models/)  screens/
+lab08/  report.md  src/  results/ (project/)  screens/
 ```
+
+Lab 6 logs every run to MLflow in `lab06/mlruns/` (ignored by Git; the runs are
+exported to `lab06/results/mlflow_runs.csv`). View them with
+`mlflow ui --backend-store-uri lab06/mlruns`. Lab 8 loads the models trained in
+Lab 7 and re-uses the Lab 4 pipeline for the individual project.
